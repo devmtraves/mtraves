@@ -1,0 +1,16 @@
+
+Customer customer = new Customer();
+
+customer.name = 'Moisés Traves';
+customer.email = 'traves8@msn.com';
+customer.phone = '11 95233-8718';
+customer.type ='Premium';
+customer.isActive = true;
+customer.balance = 123545.50;
+customer.employees = 15007L;
+customer.createdDate = Date.today();
+customer.lastModifiedDate = DateTime.Now();
+
+System.debug('Olá : ' +customer);
+
+customer.addContact ('Duda ','dudaanelli.mt@gmail.com');
